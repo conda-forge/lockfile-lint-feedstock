@@ -1,5 +1,5 @@
 context:
-  version: "5.0.0"
+  version: "5.1.2"
 
 package:
   name: lockfile-lint
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/lockfile-lint/-/lockfile-lint-${{ version }}.tgz
-  sha256: 2dc4ead906578eec2bf04a6c13044c56a942b1ebfdd7dc8e031fed34ca13b1a0
+  sha256: 0d295f2ab641570b21de98b70519d1b4a69e615fbe264d6cdfa783edfc7da8a6
 
 build:
   number: 0
